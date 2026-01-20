@@ -1,0 +1,111 @@
+:root{
+  --accent:#d03fd6;
+  --accent-dark:#c12bb8;
+  --muted:#f6f6f6;
+  --card-bg:#ffffff;
+  --border:#eae8ed;
+  --text:#333;
+}
+body{
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background:#f3f3f3;
+  margin:0;
+  padding:20px;
+  color:var(--text);
+}
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  max-width:1100px;
+  margin:0 auto 16px;
+  padding:8px 12px;
+}
+.link{ color:var(--accent); text-decoration:none; font-weight:600; }
+.container{
+  max-width:1100px;
+  margin:0 auto;
+  padding:28px;
+  background:var(--card-bg);
+  border-radius:6px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.05);
+  border:1px solid var(--border);
+}
+.login-card{
+  width:420px;
+  margin:60px auto;
+  padding:28px;
+  background:var(--card-bg);
+  border-radius:4px;
+  border:1px solid var(--border);
+  text-align:center;
+}
+.login-card h1{ margin:0 0 18px; color:var(--accent); }
+.login-card input{
+  width:100%;
+  padding:10px 12px;
+  margin:8px 0;
+  border-radius:6px;
+  border:1px solid #eee;
+}
+.btn{
+  background:var(--accent);
+  color:white;
+  border:none;
+  padding:10px 16px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:700;
+}
+.btn.ghost{
+  background:transparent;
+  border:1px solid var(--accent);
+  color:var(--accent);
+  margin-left:8px;
+}
+.row{ display:flex; gap:16px; align-items:center; margin-bottom:14px; }
+.header{ margin-bottom:22px; align-items:stretch; }
+.col{ flex:1; }
+.col.label{ max-width:200px; }
+.col.marks{ max-width:320px; }
+.col.outcome{ flex:2; }
+.big{ padding:12px 14px; border-radius:8px; background:linear-gradient(180deg,var(--accent),var(--accent-dark)); color:white; text-align:center; font-weight:700; font-size:18px; }
+.col.label{
+  background:var(--accent);
+  color:white;
+  padding:18px 12px;
+  border-radius:6px;
+  text-align:center;
+  font-weight:700;
+}
+.col.marks input{
+  width:100%;
+  padding:14px;
+  border-radius:8px;
+  border:1px solid var(--border);
+  font-size:16px;
+}
+.outcome-box{
+  min-height:56px;
+  border-radius:8px;
+  border:1px solid var(--border);
+  padding:12px;
+  background:#fff;
+  display:flex;
+  align-items:center;
+  font-size:14px;
+  color:#222;
+}
+.row.actions{ margin-top:20px; justify-content:flex-start; }
+.flash-area{ margin-bottom:12px; text-align:left; }
+.flash.error{ color:#b00020; background:#ffecec; padding:8px; border-radius:6px; }
+.flash.info{ color:#094; background:#ecffef; padding:8px; border-radius:6px; }
+.ai-box {
+  margin-top: 20px;
+  background: #f9f0ff;
+  border: 1px solid #e2b7ff;
+  padding: 12px;
+  border-radius: 8px;
+  color: #7c3aed;
+  font-weight: 600;
+}

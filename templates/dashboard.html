@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+    <title>Dashboard - Student Predictor</title>
+</head>
+<body>
+    <h2>Enter Marks (Out of 60)</h2>
+    <form method="POST">
+        {% for i in range(1,6) %}
+        <label>Unit-{{ i }}:</label><input type="number" name="unit{{ i }}" required><br>
+        {% endfor %}
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if feedback %}
+    <h3>Predicted Overall Score: {{ prediction }}</h3>
+    <ul>
+        {% for f in feedback %}
+        <li>{{ f }}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+</body>
+</html>
